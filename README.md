@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://annoris.github.io/axiom/">
+  <a href="https://annorisfdez.github.io/axiom/">
     <img src="./axiom/logo.svg" alt="AXIOM® Logo" width="220" />
   </a>
 
@@ -13,23 +13,23 @@
   </p>
 
   <p>
-    <a href="https://annoris.github.io/axiom/">
-      <img src="https://img.shields.io/badge/🌐%20Live%20Interactive%20Explorer-annoris.github.io%2Faxiom-5B2EFF?style=for-the-badge&labelColor=0E0D14" alt="Live Interactive Explorer" />
+    <a href="https://annorisfdez.github.io/axiom/">
+      <img src="https://img.shields.io/badge/🌐%20Live%20Interactive%20Explorer-annorisfdez.github.io%2Faxiom-5B2EFF?style=for-the-badge&labelColor=0E0D14" alt="Live Interactive Explorer" />
     </a>
     &nbsp;
-    <a href="https://github.com/annoris/axiom">
-      <img src="https://img.shields.io/badge/⭐%20Star%20this%20Repo-annoris%2Faxiom-D9FF66?style=for-the-badge&labelColor=0E0D14" alt="Star this Repo" />
+    <a href="https://github.com/annorisfdez/axiom">
+      <img src="https://img.shields.io/badge/⭐%20Star%20this%20Repo-annorisfdez%2Faxiom-D9FF66?style=for-the-badge&labelColor=0E0D14" alt="Star this Repo" />
     </a>
   </p>
 
   <p>
-    <a href="https://github.com/annoris/axiom/stargazers">
+    <a href="https://github.com/annorisfdez/axiom/stargazers">
       <img src="https://img.shields.io/github/stars/annoris/axiom?style=for-the-badge&color=D9FF66&labelColor=0E0D14" alt="GitHub Stars" />
     </a>
-    <a href="https://github.com/annoris/axiom/network/members">
+    <a href="https://github.com/annorisfdez/axiom/network/members">
       <img src="https://img.shields.io/github/forks/annoris/axiom?style=for-the-badge&color=5B2EFF&labelColor=0E0D14" alt="GitHub Forks" />
     </a>
-    <a href="https://github.com/annoris/axiom/issues">
+    <a href="https://github.com/annorisfdez/axiom/issues">
       <img src="https://img.shields.io/github/issues/annoris/axiom?style=for-the-badge&color=FF5E4D&labelColor=0E0D14" alt="GitHub Issues" />
     </a>
     <br />
@@ -54,7 +54,7 @@
   <img src="./axiom/axiom-preview.gif" alt="AXIOM Live Explorer" width="100%" />
   <br />
   <h3>⭐ Stop Vibe Coding. Star <code>annoris/axiom</code> &amp; explore the 106-skill catalog live!</h3>
-  <sub><em>Explora la web interactiva en <a href="https://annoris.github.io/axiom/">annoris.github.io/axiom</a> y revisa el catálogo completo de 106 comandos abajo.</em></sub>
+  <sub><em>Explora la web interactiva en <a href="https://annorisfdez.github.io/axiom/">annorisfdez.github.io/axiom</a> y revisa el catálogo completo de 106 comandos abajo.</em></sub>
 </div>
 
 <br />
@@ -250,12 +250,12 @@ flowchart TB
 
 ## 🔒 Contribute-to-Unlock the Full 106-Skill Pack &amp; Next.js 15 Source
 
-This public repository (**[`annoris/axiom`](https://github.com/annoris/axiom)**) lets you **explore the live interactive catalog ([`annoris.github.io/axiom`](https://annoris.github.io/axiom/)), study the architecture, and browse the visual vault in [`./axiom/`](./axiom/)**.
+This public repository (**[`annoris/axiom`](https://github.com/annorisfdez/axiom)**) lets you **explore the live interactive catalog ([`annorisfdez.github.io/axiom`](https://annorisfdez.github.io/axiom/)), study the architecture, and browse the visual vault in [`./axiom/`](./axiom/)**.
 
 **The complete downloadable 106 `SKILL.md` pack and full Next.js 15 source code are not publicly exposed here.** They are unlocked exclusively for **approved contributors** who strengthen the community:
 
-- 🛠️ **Submit a High-Signal Pull Request** in [`annoris/axiom`](https://github.com/annoris/axiom) (propose a new skill spec, improve `ARCHITECTURE.md` diagrams, add workflow playbooks, or contribute translations).
-- 🧠 **Open a Detailed Technical Issue** in [`annoris/axiom/issues`](https://github.com/annoris/axiom/issues) (real-world agent failure modes, prompt hardening ideas, or Live Explorer UX audits).
+- 🛠️ **Submit a High-Signal Pull Request** in [`annoris/axiom`](https://github.com/annorisfdez/axiom) (propose a new skill spec, improve `ARCHITECTURE.md` diagrams, add workflow playbooks, or contribute translations).
+- 🧠 **Open a Detailed Technical Issue** in [`annoris/axiom/issues`](https://github.com/annorisfdez/axiom/issues) (real-world agent failure modes, prompt hardening ideas, or Live Explorer UX audits).
 - 🤝 **Direct Collaboration or Sponsorship** — reach out via **[`CONTRIBUTING.md`](./CONTRIBUTING.md)** with your GitHub handle.
 
 👉 **Read [`CONTRIBUTING.md`](./CONTRIBUTING.md) for the exact step-by-step Contribute-to-Unlock process.**
@@ -267,15 +267,15 @@ This public repository (**[`annoris/axiom`](https://github.com/annoris/axiom)**)
 Help other engineers ditch vibe coding for real agentic engineering:
 
 <div align="center">
-  <a href="https://twitter.com/intent/tweet?text=Just%20discovered%20AXIOM%C2%AE%20%E2%80%94%20106%20battle-tested%20AI%20Agent%20Skills%20(68%20Engineering%20%C2%B7%2028%20Productivity%20%C2%B7%2010%20Dependencies)%20for%20Claude%20Code%2C%20Codex%2C%20Gemini%20CLI%20%26%20Cursor%20%F0%9F%94%A5%20Precision%20over%20Vibe%20Coding%3A&url=https%3A%2F%2Fgithub.com%2Fannoris%2Faxiom&hashtags=AIAgents,ClaudeCode,Cursor,GeminiCLI,OpenSource,GitHubTrending">
+  <a href="https://twitter.com/intent/tweet?text=Just%20discovered%20AXIOM%C2%AE%20%E2%80%94%20106%20battle-tested%20AI%20Agent%20Skills%20(68%20Engineering%20%C2%B7%2028%20Productivity%20%C2%B7%2010%20Dependencies)%20for%20Claude%20Code%2C%20Codex%2C%20Gemini%20CLI%20%26%20Cursor%20%F0%9F%94%A5%20Precision%20over%20Vibe%20Coding%3A&url=https%3A%2F%2Fgithub.com%2Fannorisfdez%2Faxiom&hashtags=AIAgents,ClaudeCode,Cursor,GeminiCLI,OpenSource,GitHubTrending">
     <img src="https://img.shields.io/badge/Share%20on-X%20(Twitter)-0E0D14?style=for-the-badge&logo=x&logoColor=F7F5F0" alt="Share on X" />
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fannoris%2Faxiom">
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fannorisfdez%2Faxiom">
     <img src="https://img.shields.io/badge/Share%20on-LinkedIn-0E0D14?style=for-the-badge&logo=linkedin&logoColor=D9FF66" alt="Share on LinkedIn" />
   </a>
   &nbsp;
-  <a href="https://annoris.github.io/axiom/">
+  <a href="https://annorisfdez.github.io/axiom/">
     <img src="https://img.shields.io/badge/Open-Live%20Explorer-5B2EFF?style=for-the-badge&logo=githubpages&logoColor=F7F5F0" alt="Open Live Explorer" />
   </a>
 </div>
